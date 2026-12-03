@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02",
-  "as_of": "2026-12-01",
+  "generated": "2026-12-03",
+  "as_of": "2026-12-03",
   "year": 2026,
   "base": "2025-12-31",
   "days": [
@@ -234,7 +234,9 @@
     "2026-11-25",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
   ],
   "series": {
     "picks": {
@@ -281,7 +283,7 @@
         195.28,
         192.0,
         191.03,
-        173.36,
+        173.35,
         168.1,
         173.98,
         166.31,
@@ -470,10 +472,12 @@
         223.94,
         242.55,
         262.42,
-        268.0
+        268.0,
+        269.46,
+        275.48
       ],
-      "ytd": 1.68,
-      "since_call": -0.369,
+      "ytd": 1.7548,
+      "since_call": -0.3513,
       "max_drawdown": {
         "change": -0.6368,
         "peak": "2026-06-22",
@@ -713,10 +717,12 @@
         92.48,
         96.73,
         102.9,
-        109.48
+        109.48,
+        109.07,
+        113.53
       ],
-      "ytd": 0.0948,
-      "since_call": -0.3683,
+      "ytd": 0.1353,
+      "since_call": -0.3449,
       "max_drawdown": {
         "change": -0.616,
         "peak": "2026-06-22",
@@ -956,10 +962,12 @@
         92.62,
         94.67,
         96.76,
-        98.47
+        98.47,
+        97.52,
+        96.53
       ],
-      "ytd": -0.0153,
-      "since_call": -0.0988,
+      "ytd": -0.0347,
+      "since_call": -0.1165,
       "max_drawdown": {
         "change": -0.2176,
         "peak": "2026-10-06",
@@ -1199,10 +1207,12 @@
         105.92,
         107.64,
         108.32,
-        109.22
+        109.22,
+        109.2,
+        109.26
       ],
-      "ytd": 0.0922,
-      "since_call": -0.0347,
+      "ytd": 0.0926,
+      "since_call": -0.0344,
       "max_drawdown": {
         "change": -0.1146,
         "peak": "2026-10-06",
@@ -1220,7 +1230,7 @@
     "first_published": "2026-09-27",
     "entry": "2026-09-28",
     "live_from": "2026-09-28",
-    "basket_ytd": 1.4679,
+    "basket_ytd": 1.5522,
     "rows": [
       {
         "id": "sk_hynix",
@@ -1228,8 +1238,8 @@
         "quote": "000660.KS",
         "weight": 0.2,
         "role": "The leading HBM supplier and a top DRAM maker. It sells almost nothing but memory, so memory prices reach its results directly.",
-        "ytd": 1.1427,
-        "since_pick": -0.254
+        "ytd": 1.1897,
+        "since_pick": -0.2377
       },
       {
         "id": "micron",
@@ -1237,8 +1247,8 @@
         "quote": "MU",
         "weight": 0.2,
         "role": "The largest US memory maker, selling DRAM, HBM and NAND. Memory is its whole business.",
-        "ytd": 1.5651,
-        "since_pick": -0.3058
+        "ytd": 1.6686,
+        "since_pick": -0.2778
       },
       {
         "id": "sandisk",
@@ -1246,8 +1256,8 @@
         "quote": "SNDK",
         "weight": 0.2,
         "role": "NAND flash and SSDs, spun out of Western Digital in February 2025. The only pure NAND maker listed in the US.",
-        "ytd": 2.1812,
-        "since_pick": -0.5591
+        "ytd": 2.4079,
+        "since_pick": -0.5277
       },
       {
         "id": "samsung",
@@ -1255,8 +1265,8 @@
         "quote": "005930.KS",
         "weight": 0.2,
         "role": "A top DRAM, HBM and NAND maker, but phones, displays and its foundry dilute the memory exposure.",
-        "ytd": 0.782,
-        "since_pick": -0.2525
+        "ytd": 0.7985,
+        "since_pick": -0.2456
       },
       {
         "id": "kioxia",
@@ -1264,8 +1274,8 @@
         "quote": "285A.T",
         "weight": 0.2,
         "role": "NAND flash, the former Toshiba Memory, listed in Tokyo since December 2024. It shares its fabs with Sandisk through a joint venture.",
-        "ytd": 1.6685,
-        "since_pick": -0.4734
+        "ytd": 1.6961,
+        "since_pick": -0.468
       }
     ]
   },
@@ -1277,8 +1287,8 @@
         "quote": "NVDA",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.158,
-        "since_pick": -0.3154
+        "ytd": -0.1895,
+        "since_pick": -0.341
       },
       {
         "id": "broadcom",
@@ -1286,8 +1296,8 @@
         "quote": "AVGO",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0068,
-        "since_pick": -0.0221
+        "ytd": -0.0004,
+        "since_pick": -0.0157
       },
       {
         "id": "microsoft",
@@ -1295,8 +1305,8 @@
         "quote": "MSFT",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0087,
-        "since_pick": -0.0645
+        "ytd": -0.0261,
+        "since_pick": -0.0809
       },
       {
         "id": "alphabet",
@@ -1304,8 +1314,8 @@
         "quote": "GOOGL",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0397,
-        "since_pick": -0.1248
+        "ytd": -0.0662,
+        "since_pick": -0.1489
       },
       {
         "id": "amazon",
@@ -1313,8 +1323,8 @@
         "quote": "AMZN",
         "weight": 0.166667,
         "role": "",
-        "ytd": 0.1372,
-        "since_pick": 0.0663
+        "ytd": 0.1211,
+        "since_pick": 0.0513
       },
       {
         "id": "meta",
@@ -1322,8 +1332,8 @@
         "quote": "META",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0158,
-        "since_pick": -0.0945
+        "ytd": -0.0469,
+        "since_pick": -0.1231
       }
     ]
   },
