@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "as_of": "2026-12-03",
   "year": 2026,
   "base": "2025-12-31",
@@ -283,7 +283,7 @@
         195.28,
         192.0,
         191.03,
-        173.35,
+        173.36,
         168.1,
         173.98,
         166.31,
@@ -474,10 +474,10 @@
         262.42,
         268.0,
         269.46,
-        275.48
+        280.56
       ],
-      "ytd": 1.7548,
-      "since_call": -0.3513,
+      "ytd": 1.8056,
+      "since_call": -0.3394,
       "max_drawdown": {
         "change": -0.6368,
         "peak": "2026-06-22",
@@ -719,10 +719,10 @@
         102.9,
         109.48,
         109.07,
-        113.53
+        112.03
       ],
-      "ytd": 0.1353,
-      "since_call": -0.3449,
+      "ytd": 0.1203,
+      "since_call": -0.3535,
       "max_drawdown": {
         "change": -0.616,
         "peak": "2026-06-22",
@@ -836,7 +836,7 @@
         111.14,
         111.81,
         112.28,
-        111.33,
+        111.34,
         110.04,
         108.61,
         103.78,
@@ -1209,10 +1209,10 @@
         108.32,
         109.22,
         109.2,
-        109.26
+        109.24
       ],
-      "ytd": 0.0926,
-      "since_call": -0.0344,
+      "ytd": 0.0924,
+      "since_call": -0.0345,
       "max_drawdown": {
         "change": -0.1146,
         "peak": "2026-10-06",
@@ -1230,7 +1230,7 @@
     "first_published": "2026-09-27",
     "entry": "2026-09-28",
     "live_from": "2026-09-28",
-    "basket_ytd": 1.5522,
+    "basket_ytd": 1.5748,
     "rows": [
       {
         "id": "sk_hynix",
@@ -1238,8 +1238,8 @@
         "quote": "000660.KS",
         "weight": 0.2,
         "role": "The leading HBM supplier and a top DRAM maker. It sells almost nothing but memory, so memory prices reach its results directly.",
-        "ytd": 1.1897,
-        "since_pick": -0.2377
+        "ytd": 1.2709,
+        "since_pick": -0.2094
       },
       {
         "id": "micron",
@@ -1256,8 +1256,8 @@
         "quote": "SNDK",
         "weight": 0.2,
         "role": "NAND flash and SSDs, spun out of Western Digital in February 2025. The only pure NAND maker listed in the US.",
-        "ytd": 2.4079,
-        "since_pick": -0.5277
+        "ytd": 2.1812,
+        "since_pick": -0.5591
       },
       {
         "id": "samsung",
@@ -1265,8 +1265,8 @@
         "quote": "005930.KS",
         "weight": 0.2,
         "role": "A top DRAM, HBM and NAND maker, but phones, displays and its foundry dilute the memory exposure.",
-        "ytd": 0.7985,
-        "since_pick": -0.2456
+        "ytd": 0.8517,
+        "since_pick": -0.2232
       },
       {
         "id": "kioxia",
@@ -1274,8 +1274,8 @@
         "quote": "285A.T",
         "weight": 0.2,
         "role": "NAND flash, the former Toshiba Memory, listed in Tokyo since December 2024. It shares its fabs with Sandisk through a joint venture.",
-        "ytd": 1.6961,
-        "since_pick": -0.468
+        "ytd": 1.9015,
+        "since_pick": -0.4275
       }
     ]
   },
