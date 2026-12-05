@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04",
-  "as_of": "2026-12-03",
+  "generated": "2026-12-05",
+  "as_of": "2026-12-04",
   "year": 2026,
   "base": "2025-12-31",
   "days": [
@@ -236,7 +236,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "series": {
     "picks": {
@@ -466,20 +467,21 @@
         250.25,
         252.83,
         254.65,
-        233.97,
-        239.11,
-        244.11,
-        223.94,
-        242.55,
-        262.42,
-        268.0,
-        269.46,
-        280.56
+        227.96,
+        236.46,
+        237.59,
+        215.69,
+        238.97,
+        260.61,
+        267.79,
+        267.75,
+        283.22,
+        270.62
       ],
-      "ytd": 1.8056,
-      "since_call": -0.3394,
+      "ytd": 1.7062,
+      "since_call": -0.3628,
       "max_drawdown": {
-        "change": -0.6368,
+        "change": -0.6501,
         "peak": "2026-06-22",
         "low": "2026-11-25"
       }
@@ -711,20 +713,21 @@
         104.8,
         104.11,
         100.98,
-        90.16,
-        101.76,
-        94.34,
-        92.48,
-        96.73,
-        102.9,
-        109.48,
-        109.07,
-        112.03
+        86.78,
+        100.27,
+        90.68,
+        87.84,
+        94.72,
+        101.88,
+        109.36,
+        108.11,
+        113.53,
+        108.26
       ],
-      "ytd": 0.1203,
-      "since_call": -0.3535,
+      "ytd": 0.0826,
+      "since_call": -0.3753,
       "max_drawdown": {
-        "change": -0.616,
+        "change": -0.6304,
         "peak": "2026-06-22",
         "low": "2026-11-20"
       }
@@ -836,7 +839,7 @@
         111.14,
         111.81,
         112.28,
-        111.34,
+        111.33,
         110.04,
         108.61,
         103.78,
@@ -964,10 +967,11 @@
         96.76,
         98.47,
         97.52,
-        96.53
+        96.53,
+        92.89
       ],
-      "ytd": -0.0347,
-      "since_call": -0.1165,
+      "ytd": -0.0711,
+      "since_call": -0.1498,
       "max_drawdown": {
         "change": -0.2176,
         "peak": "2026-10-06",
@@ -1209,10 +1213,11 @@
         108.32,
         109.22,
         109.2,
-        109.24
+        109.24,
+        107.6
       ],
-      "ytd": 0.0924,
-      "since_call": -0.0345,
+      "ytd": 0.076,
+      "since_call": -0.049,
       "max_drawdown": {
         "change": -0.1146,
         "peak": "2026-10-06",
@@ -1230,7 +1235,7 @@
     "first_published": "2026-09-27",
     "entry": "2026-09-28",
     "live_from": "2026-09-28",
-    "basket_ytd": 1.5748,
+    "basket_ytd": 1.5234,
     "rows": [
       {
         "id": "sk_hynix",
@@ -1238,8 +1243,8 @@
         "quote": "000660.KS",
         "weight": 0.2,
         "role": "The leading HBM supplier and a top DRAM maker. It sells almost nothing but memory, so memory prices reach its results directly.",
-        "ytd": 1.2709,
-        "since_pick": -0.2094
+        "ytd": 1.1431,
+        "since_pick": -0.2539
       },
       {
         "id": "micron",
@@ -1247,8 +1252,8 @@
         "quote": "MU",
         "weight": 0.2,
         "role": "The largest US memory maker, selling DRAM, HBM and NAND. Memory is its whole business.",
-        "ytd": 1.6686,
-        "since_pick": -0.2778
+        "ytd": 1.5494,
+        "since_pick": -0.31
       },
       {
         "id": "sandisk",
@@ -1256,8 +1261,8 @@
         "quote": "SNDK",
         "weight": 0.2,
         "role": "NAND flash and SSDs, spun out of Western Digital in February 2025. The only pure NAND maker listed in the US.",
-        "ytd": 2.1812,
-        "since_pick": -0.5591
+        "ytd": 2.453,
+        "since_pick": -0.5215
       },
       {
         "id": "samsung",
@@ -1265,8 +1270,8 @@
         "quote": "005930.KS",
         "weight": 0.2,
         "role": "A top DRAM, HBM and NAND maker, but phones, displays and its foundry dilute the memory exposure.",
-        "ytd": 0.8517,
-        "since_pick": -0.2232
+        "ytd": 0.7515,
+        "since_pick": -0.2653
       },
       {
         "id": "kioxia",
@@ -1274,8 +1279,8 @@
         "quote": "285A.T",
         "weight": 0.2,
         "role": "NAND flash, the former Toshiba Memory, listed in Tokyo since December 2024. It shares its fabs with Sandisk through a joint venture.",
-        "ytd": 1.9015,
-        "since_pick": -0.4275
+        "ytd": 1.72,
+        "since_pick": -0.4633
       }
     ]
   },
@@ -1287,8 +1292,8 @@
         "quote": "NVDA",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.1895,
-        "since_pick": -0.341
+        "ytd": -0.2528,
+        "since_pick": -0.3925
       },
       {
         "id": "broadcom",
@@ -1296,8 +1301,8 @@
         "quote": "AVGO",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0004,
-        "since_pick": -0.0157
+        "ytd": -0.0785,
+        "since_pick": -0.0927
       },
       {
         "id": "microsoft",
@@ -1305,8 +1310,8 @@
         "quote": "MSFT",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0261,
-        "since_pick": -0.0809
+        "ytd": -0.0618,
+        "since_pick": -0.1146
       },
       {
         "id": "alphabet",
@@ -1314,8 +1319,8 @@
         "quote": "GOOGL",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0662,
-        "since_pick": -0.1489
+        "ytd": -0.0864,
+        "since_pick": -0.1674
       },
       {
         "id": "amazon",
@@ -1323,8 +1328,8 @@
         "quote": "AMZN",
         "weight": 0.166667,
         "role": "",
-        "ytd": 0.1211,
-        "since_pick": 0.0513
+        "ytd": 0.1027,
+        "since_pick": 0.034
       },
       {
         "id": "meta",
@@ -1332,8 +1337,8 @@
         "quote": "META",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0469,
-        "since_pick": -0.1231
+        "ytd": -0.0497,
+        "since_pick": -0.1257
       }
     ]
   },
