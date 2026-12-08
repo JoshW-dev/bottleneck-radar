@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:19:18Z",
+  "checked_at": "2026-12-08T07:24:09Z",
   "sets": [
     {
       "set": "2026-09",
@@ -10,8 +10,8 @@
       "summary": {
         "right": 2,
         "wrong": 0,
-        "open": 6,
-        "void": 5,
+        "open": 5,
+        "void": 6,
         "total": 13,
         "resolved": 2,
         "hit_rate": 1.0,
@@ -24,8 +24,8 @@
   "summary": {
     "right": 2,
     "wrong": 0,
-    "open": 6,
-    "void": 5,
+    "open": 5,
+    "void": 6,
     "total": 13,
     "resolved": 2,
     "hit_rate": 1.0,
@@ -87,36 +87,38 @@
     },
     "capex-q3-up": {
       "id": "capex-q3-up",
-      "checked_at": "2026-12-05T03:19:18Z",
-      "status": "open"
+      "checked_at": "2026-12-08T07:24:09Z",
+      "status": "void",
+      "resolved_at": "2026-12-08T07:24:09Z",
+      "note": "No data to check it against by 2026-12-08."
     },
     "fund-memory-40": {
       "id": "fund-memory-40",
-      "checked_at": "2026-12-05T03:19:18Z",
+      "checked_at": "2026-12-08T07:24:09Z",
       "status": "open"
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2026-12-05T03:19:18Z",
+      "checked_at": "2026-12-08T07:24:09Z",
       "status": "open",
-      "so_far": -0.1238,
-      "observed": "2026-12-04",
+      "so_far": -0.1714,
+      "observed": "2026-12-07",
       "leaning": "wrong"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2026-12-05T03:19:18Z",
+      "checked_at": "2026-12-08T07:24:09Z",
       "status": "open",
-      "so_far": -0.2197,
-      "observed": "2026-12-04",
+      "so_far": -0.2413,
+      "observed": "2026-12-07",
       "leaning": "wrong"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2026-12-05T03:19:18Z",
+      "checked_at": "2026-12-08T07:24:09Z",
       "status": "open",
-      "so_far": -0.3138,
-      "observed": "2026-12-04",
+      "so_far": -0.3251,
+      "observed": "2026-12-07",
       "leaning": "wrong"
     },
     "picks-fall-25": {
@@ -130,7 +132,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2026-12-05T03:19:18Z",
+      "checked_at": "2026-12-08T07:24:09Z",
       "status": "open"
     }
   }
