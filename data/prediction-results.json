@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T07:24:09Z",
+  "checked_at": "2026-12-09T06:23:05Z",
   "sets": [
     {
       "set": "2026-09",
@@ -34,10 +34,6 @@
     "mean_confidence": 0.7308
   },
   "waiting": {
-    "capex MSFT": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env.",
-    "capex AMZN": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env.",
-    "capex GOOGL": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env.",
-    "capex META": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env.",
     "13f 0002045724": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env."
   },
   "results": {
@@ -94,31 +90,31 @@
     },
     "fund-memory-40": {
       "id": "fund-memory-40",
-      "checked_at": "2026-12-08T07:24:09Z",
+      "checked_at": "2026-12-09T06:23:05Z",
       "status": "open"
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2026-12-08T07:24:09Z",
+      "checked_at": "2026-12-09T06:23:05Z",
       "status": "open",
-      "so_far": -0.1714,
-      "observed": "2026-12-07",
+      "so_far": -0.167,
+      "observed": "2026-12-08",
       "leaning": "wrong"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2026-12-08T07:24:09Z",
+      "checked_at": "2026-12-09T06:23:05Z",
       "status": "open",
-      "so_far": -0.2413,
-      "observed": "2026-12-07",
+      "so_far": -0.2501,
+      "observed": "2026-12-08",
       "leaning": "wrong"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2026-12-08T07:24:09Z",
+      "checked_at": "2026-12-09T06:23:05Z",
       "status": "open",
-      "so_far": -0.3251,
-      "observed": "2026-12-07",
+      "so_far": -0.3284,
+      "observed": "2026-12-08",
       "leaning": "wrong"
     },
     "picks-fall-25": {
@@ -132,7 +128,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2026-12-08T07:24:09Z",
+      "checked_at": "2026-12-09T06:23:05Z",
       "status": "open"
     }
   }
