@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10",
-  "as_of": "2026-12-09",
+  "generated": "2026-12-11",
+  "as_of": "2026-12-10",
   "year": 2026,
   "base": "2025-12-31",
   "days": [
@@ -240,7 +240,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "series": {
     "picks": {
@@ -482,10 +483,11 @@
         270.62,
         261.97,
         262.35,
-        262.93
+        262.93,
+        261.47
       ],
-      "ytd": 1.6293,
-      "since_call": -0.3809,
+      "ytd": 1.6147,
+      "since_call": -0.3843,
       "max_drawdown": {
         "change": -0.6501,
         "peak": "2026-06-22",
@@ -731,10 +733,11 @@
         108.26,
         99.84,
         98.15,
-        104.54
+        104.54,
+        98.42
       ],
-      "ytd": 0.0454,
-      "since_call": -0.3968,
+      "ytd": -0.0158,
+      "since_call": -0.4321,
       "max_drawdown": {
         "change": -0.6304,
         "peak": "2026-06-22",
@@ -980,10 +983,11 @@
         92.89,
         92.96,
         93.98,
-        93.31
+        93.31,
+        91.24
       ],
-      "ytd": -0.0669,
-      "since_call": -0.146,
+      "ytd": -0.0876,
+      "since_call": -0.165,
       "max_drawdown": {
         "change": -0.2176,
         "peak": "2026-10-06",
@@ -1229,10 +1233,11 @@
         107.6,
         106.58,
         107.05,
-        107.11
+        107.11,
+        103.97
       ],
-      "ytd": 0.0711,
-      "since_call": -0.0534,
+      "ytd": 0.0397,
+      "since_call": -0.0811,
       "max_drawdown": {
         "change": -0.1146,
         "peak": "2026-10-06",
@@ -1250,7 +1255,7 @@
     "first_published": "2026-09-27",
     "entry": "2026-09-28",
     "live_from": "2026-09-28",
-    "basket_ytd": 1.4305,
+    "basket_ytd": 1.385,
     "rows": [
       {
         "id": "sk_hynix",
@@ -1258,8 +1263,8 @@
         "quote": "000660.KS",
         "weight": 0.2,
         "role": "The leading HBM supplier and a top DRAM maker. It sells almost nothing but memory, so memory prices reach its results directly.",
-        "ytd": 1.1007,
-        "since_pick": -0.2687
+        "ytd": 1.1676,
+        "since_pick": -0.2454
       },
       {
         "id": "micron",
@@ -1267,8 +1272,8 @@
         "quote": "MU",
         "weight": 0.2,
         "role": "The largest US memory maker, selling DRAM, HBM and NAND. Memory is its whole business.",
-        "ytd": 1.5914,
-        "since_pick": -0.2987
+        "ytd": 1.4887,
+        "since_pick": -0.3265
       },
       {
         "id": "sandisk",
@@ -1276,8 +1281,8 @@
         "quote": "SNDK",
         "weight": 0.2,
         "role": "NAND flash and SSDs, spun out of Western Digital in February 2025. The only pure NAND maker listed in the US.",
-        "ytd": 2.1484,
-        "since_pick": -0.5637
+        "ytd": 1.8791,
+        "since_pick": -0.601
       },
       {
         "id": "samsung",
@@ -1285,8 +1290,8 @@
         "quote": "005930.KS",
         "weight": 0.2,
         "role": "A top DRAM, HBM and NAND maker, but phones, displays and its foundry dilute the memory exposure.",
-        "ytd": 0.691,
-        "since_pick": -0.2907
+        "ytd": 0.7329,
+        "since_pick": -0.2731
       },
       {
         "id": "kioxia",
@@ -1294,8 +1299,8 @@
         "quote": "285A.T",
         "weight": 0.2,
         "role": "NAND flash, the former Toshiba Memory, listed in Tokyo since December 2024. It shares its fabs with Sandisk through a joint venture.",
-        "ytd": 1.6211,
-        "since_pick": -0.4828
+        "ytd": 1.6568,
+        "since_pick": -0.4758
       }
     ]
   },
@@ -1307,8 +1312,8 @@
         "quote": "NVDA",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.285,
-        "since_pick": -0.4187
+        "ytd": -0.324,
+        "since_pick": -0.4504
       },
       {
         "id": "broadcom",
@@ -1316,8 +1321,8 @@
         "quote": "AVGO",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0809,
-        "since_pick": -0.095
+        "ytd": -0.0626,
+        "since_pick": -0.077
       },
       {
         "id": "microsoft",
@@ -1325,8 +1330,8 @@
         "quote": "MSFT",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0454,
-        "since_pick": -0.0991
+        "ytd": -0.0793,
+        "since_pick": -0.1311
       },
       {
         "id": "alphabet",
@@ -1334,8 +1339,8 @@
         "quote": "GOOGL",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.0949,
-        "since_pick": -0.175
+        "ytd": -0.1287,
+        "since_pick": -0.2059
       },
       {
         "id": "amazon",
@@ -1343,8 +1348,8 @@
         "quote": "AMZN",
         "weight": 0.166667,
         "role": "",
-        "ytd": 0.1158,
-        "since_pick": 0.0463
+        "ytd": 0.0826,
+        "since_pick": 0.0152
       },
       {
         "id": "meta",
@@ -1352,8 +1357,8 @@
         "quote": "META",
         "weight": 0.166667,
         "role": "",
-        "ytd": -0.011,
-        "since_pick": -0.0901
+        "ytd": -0.0138,
+        "since_pick": -0.0926
       }
     ]
   },
