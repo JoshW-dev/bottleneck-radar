@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T09:42:05Z",
+  "checked_at": "2026-12-17T02:01:29Z",
   "sets": [
     {
       "set": "2026-09",
@@ -10,8 +10,8 @@
       "summary": {
         "right": 2,
         "wrong": 0,
-        "open": 5,
-        "void": 6,
+        "open": 4,
+        "void": 7,
         "total": 13,
         "resolved": 2,
         "hit_rate": 1.0,
@@ -24,8 +24,8 @@
   "summary": {
     "right": 2,
     "wrong": 0,
-    "open": 5,
-    "void": 6,
+    "open": 4,
+    "void": 7,
     "total": 13,
     "resolved": 2,
     "hit_rate": 1.0,
@@ -90,31 +90,33 @@
     },
     "fund-memory-40": {
       "id": "fund-memory-40",
-      "checked_at": "2026-12-16T09:42:05Z",
-      "status": "open"
+      "checked_at": "2026-12-17T02:01:29Z",
+      "status": "void",
+      "resolved_at": "2026-12-17T02:01:29Z",
+      "note": "No data to check it against by 2026-12-17."
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2026-12-16T09:42:05Z",
+      "checked_at": "2026-12-17T02:01:29Z",
       "status": "open",
-      "so_far": -0.1697,
-      "observed": "2026-12-14",
+      "so_far": -0.1554,
+      "observed": "2026-12-15",
       "leaning": "wrong"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2026-12-16T09:42:05Z",
+      "checked_at": "2026-12-17T02:01:29Z",
       "status": "open",
-      "so_far": -0.2567,
-      "observed": "2026-12-14",
+      "so_far": -0.2602,
+      "observed": "2026-12-15",
       "leaning": "wrong"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2026-12-16T09:42:05Z",
+      "checked_at": "2026-12-17T02:01:29Z",
       "status": "open",
-      "so_far": -0.3162,
-      "observed": "2026-12-14",
+      "so_far": -0.3163,
+      "observed": "2026-12-15",
       "leaning": "wrong"
     },
     "picks-fall-25": {
@@ -128,7 +130,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2026-12-16T09:42:05Z",
+      "checked_at": "2026-12-17T02:01:29Z",
       "status": "open"
     }
   }
