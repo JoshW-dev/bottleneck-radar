@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T02:01:29Z",
+  "checked_at": "2026-12-18T01:11:29Z",
   "sets": [
     {
       "set": "2026-09",
@@ -33,9 +33,7 @@
     "brier": 0.0763,
     "mean_confidence": 0.7308
   },
-  "waiting": {
-    "13f 0002045724": "SEC_USER_AGENT is not set. SEC rejects scripts without a contact, so set it to 'Your Name you@example.com' in .env."
-  },
+  "waiting": {},
   "results": {
     "ddr5-price-holds": {
       "id": "ddr5-price-holds",
@@ -97,26 +95,26 @@
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2026-12-17T02:01:29Z",
+      "checked_at": "2026-12-18T01:11:29Z",
       "status": "open",
-      "so_far": -0.1554,
-      "observed": "2026-12-15",
+      "so_far": -0.1012,
+      "observed": "2026-12-16",
       "leaning": "wrong"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2026-12-17T02:01:29Z",
+      "checked_at": "2026-12-18T01:11:29Z",
       "status": "open",
-      "so_far": -0.2602,
-      "observed": "2026-12-15",
+      "so_far": -0.2528,
+      "observed": "2026-12-16",
       "leaning": "wrong"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2026-12-17T02:01:29Z",
+      "checked_at": "2026-12-18T01:11:29Z",
       "status": "open",
-      "so_far": -0.3163,
-      "observed": "2026-12-15",
+      "so_far": -0.3048,
+      "observed": "2026-12-16",
       "leaning": "wrong"
     },
     "picks-fall-25": {
@@ -130,7 +128,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2026-12-17T02:01:29Z",
+      "checked_at": "2026-12-18T01:11:29Z",
       "status": "open"
     }
   }
