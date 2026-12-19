@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T01:11:29Z",
+  "checked_at": "2026-12-19T01:00:15Z",
   "sets": [
     {
       "set": "2026-09",
@@ -95,26 +95,26 @@
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2026-12-18T01:11:29Z",
+      "checked_at": "2026-12-19T01:00:15Z",
       "status": "open",
-      "so_far": -0.1012,
-      "observed": "2026-12-16",
+      "so_far": -0.091,
+      "observed": "2026-12-17",
       "leaning": "wrong"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2026-12-18T01:11:29Z",
+      "checked_at": "2026-12-19T01:00:15Z",
       "status": "open",
-      "so_far": -0.2528,
-      "observed": "2026-12-16",
+      "so_far": -0.2693,
+      "observed": "2026-12-17",
       "leaning": "wrong"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2026-12-18T01:11:29Z",
+      "checked_at": "2026-12-19T01:00:15Z",
       "status": "open",
-      "so_far": -0.3048,
-      "observed": "2026-12-16",
+      "so_far": -0.3026,
+      "observed": "2026-12-17",
       "leaning": "wrong"
     },
     "picks-fall-25": {
@@ -128,7 +128,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2026-12-18T01:11:29Z",
+      "checked_at": "2026-12-19T01:00:15Z",
       "status": "open"
     }
   }
