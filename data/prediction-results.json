@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T02:24:44Z",
+  "checked_at": "2027-01-02T02:24:22Z",
   "sets": [
     {
       "set": "2026-09",
@@ -9,28 +9,28 @@
       "intact": true,
       "summary": {
         "right": 2,
-        "wrong": 0,
-        "open": 4,
+        "wrong": 3,
+        "open": 1,
         "void": 7,
         "total": 13,
-        "resolved": 2,
-        "hit_rate": 1.0,
-        "expected_right": 1.45,
-        "brier": 0.0763,
+        "resolved": 5,
+        "hit_rate": 0.4,
+        "expected_right": 3.1,
+        "brier": 0.212,
         "mean_confidence": 0.7308
       }
     }
   ],
   "summary": {
     "right": 2,
-    "wrong": 0,
-    "open": 4,
+    "wrong": 3,
+    "open": 1,
     "void": 7,
     "total": 13,
-    "resolved": 2,
-    "hit_rate": 1.0,
-    "expected_right": 1.45,
-    "brier": 0.0763,
+    "resolved": 5,
+    "hit_rate": 0.4,
+    "expected_right": 3.1,
+    "brier": 0.212,
     "mean_confidence": 0.7308
   },
   "waiting": {},
@@ -95,27 +95,30 @@
     },
     "gev-beats-sp500": {
       "id": "gev-beats-sp500",
-      "checked_at": "2027-01-01T02:24:44Z",
-      "status": "open",
-      "so_far": -0.1059,
-      "observed": "2026-12-30",
-      "leaning": "wrong"
+      "checked_at": "2027-01-02T02:24:22Z",
+      "status": "wrong",
+      "value": -0.1087,
+      "observed": "2026-12-31",
+      "source": "Yahoo Finance daily closes in US dollars",
+      "resolved_at": "2027-01-02T02:24:22Z"
     },
     "picks-beat-consensus": {
       "id": "picks-beat-consensus",
-      "checked_at": "2027-01-01T02:24:44Z",
-      "status": "open",
-      "so_far": -0.3455,
-      "observed": "2026-12-30",
-      "leaning": "wrong"
+      "checked_at": "2027-01-02T02:24:22Z",
+      "status": "wrong",
+      "value": -0.3424,
+      "observed": "2026-12-31",
+      "source": "Yahoo Finance daily closes in US dollars",
+      "resolved_at": "2027-01-02T02:24:22Z"
     },
     "picks-beat-sp500": {
       "id": "picks-beat-sp500",
-      "checked_at": "2027-01-01T02:24:44Z",
-      "status": "open",
-      "so_far": -0.3767,
-      "observed": "2026-12-30",
-      "leaning": "wrong"
+      "checked_at": "2027-01-02T02:24:22Z",
+      "status": "wrong",
+      "value": -0.3736,
+      "observed": "2026-12-31",
+      "source": "Yahoo Finance daily closes in US dollars",
+      "resolved_at": "2027-01-02T02:24:22Z"
     },
     "picks-fall-25": {
       "id": "picks-fall-25",
@@ -128,7 +131,7 @@
     },
     "ge-backlog-125": {
       "id": "ge-backlog-125",
-      "checked_at": "2027-01-01T02:24:44Z",
+      "checked_at": "2027-01-02T02:24:22Z",
       "status": "open"
     }
   }

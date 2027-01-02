@@ -1,10 +1,10 @@
 {
-  "generated": "2027-01-01",
-  "as_of": "2026-12-30",
+  "generated": "2027-01-02",
+  "as_of": "2026-12-31",
   "year": 2027,
-  "base": "2026-12-30",
+  "base": "2026-12-31",
   "days": [
-    "2026-12-30"
+    "2026-12-31"
   ],
   "series": {
     "picks": {
@@ -68,8 +68,8 @@
     "headline": "Contract prices for DRAM and NAND are almost nine times what they were a year ago.",
     "rule": "Equal weight across the call's owners, bought at the first close after the call is published and held until the next call replaces it. Prices in US dollars, dividends included.",
     "first_published": "2026-09-27",
-    "entry": "2026-12-30",
-    "live_from": "2026-12-30",
+    "entry": "2026-12-31",
+    "live_from": "2026-12-31",
     "basket_ytd": 0.0,
     "rows": [
       {
@@ -183,7 +183,7 @@
       {
         "period": "2026-06-30",
         "filed": "2026-08-14",
-        "bought_on": "2026-12-30",
+        "bought_on": "2026-12-31",
         "positions": 23,
         "bought": 1.0,
         "missing": []
